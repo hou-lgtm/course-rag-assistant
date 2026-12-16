@@ -1,0 +1,5 @@
+[
+ {"id":"A1","docId":"A","docTitle":"摄影基础","sectionTitle":"相机焦距","text":"在画幅相同的条件下，焦距越长，视角越窄。"},
+ {"id":"A2","docId":"A","docTitle":"摄影基础","sectionTitle":"快门速度","text":"缩短曝光时间可以减少运动模糊。"},
+ {"id":"B1","docId":"B","docTitle":"声音基础","sectionTitle":"录音电平","text":"录音时预留峰值余量，避免削波失真。"}
+]
